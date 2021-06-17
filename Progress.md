@@ -1,0 +1,1 @@
+* Modified DataLoader from Alex's code to use multiple workers. This drastically cuts down the data-loading portion of the time spent training/evaluation BPNet models
