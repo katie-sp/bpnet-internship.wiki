@@ -1,1 +1,1 @@
-Welcome to the bpnet-internship wiki AKA my lab notebook! I will need to organize this better in the future but for now I have a few basic pages.
+Welcome to the bpnet-internship wiki AKA my lab notebook! I will need to reorganize this or move to google docs in the future but for now I have a few basic pages here.
