@@ -4,5 +4,5 @@ My basic modified data loader, which uses multiple workers to make data loading 
 
 Notebook that evaluates the performance of my multi-task DataLoader:
 [notebook](https://github.com/katie-sp/bpnet-internship/blob/d03d24a91fe3481c194f19b42e3864fcf820ed49/multitask_profile_model_example/performance_evaluation.ipynb)
-Also, a Google spreadsheet with all the performance metrics for SPI1 and GATA2 performance metrics: 
-[spreadsheet](https://docs.google.com/spreadsheets/d/1BXC8yY809Zoo6NIPjypzYnx0Rv2m0Gq8Ni-azA7H0M4/edit#gid=531581885)
+(Also, a Google spreadsheet with all the performance metrics for SPI1 and GATA2 performance metrics: 
+[spreadsheet](https://docs.google.com/spreadsheets/d/1BXC8yY809Zoo6NIPjypzYnx0Rv2m0Gq8Ni-azA7H0M4/edit#gid=531581885))
