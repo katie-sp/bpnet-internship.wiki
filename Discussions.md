@@ -5,4 +5,9 @@ General discussion topics from meetings w/ Alex before June 17:
 * Positive vs negative strands and their importance (or lack thereof) in the context of BPNet
 
 **July 2 Zoom meeting**:
-General topics I want to cover include statuses (in the context of multi-task performance evaluation), any interesting stuff we see in the performance metrics of SPI1 and GATA2, and importance scores (DeepLIFT and DeepSHAP)
+* Clarified how statuses work (in the context of profile_performance script for multi-task performance evaluation)
+* Looked at the metrics I found for single-task and multi-task training on SPI1 and GATA2 ([metrics spreadsheet](https://docs.google.com/spreadsheets/d/1BXC8yY809Zoo6NIPjypzYnx0Rv2m0Gq8Ni-azA7H0M4/edit?usp=sharing))
+  * Alex found this interesting - I need to check my code to make sure the metrics are correct, and I can do this by training a model on GATA2 and one on SPI1, then plotting true vs pred counts for both tasks.
+  * I could maybe talk to Jacob about my multi-task experimenting if I see more interesting results.
+* Went over DeepLIFT/DeepSHAP and the basics of how it works and what it does. Alex sent me code for DeepSHAP.
+* Clarified what controls are in ChIP-seq experiments. Alex said that we don't really _need_ controls, and especially for CUT&RUN we don't use them.
