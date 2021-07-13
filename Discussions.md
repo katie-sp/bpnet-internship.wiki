@@ -11,3 +11,14 @@ General discussion topics from meetings w/ Alex before June 17:
   * I could maybe talk to Jacob about my multi-task experimenting if I see more interesting results.
 * Went over DeepLIFT/DeepSHAP and the basics of how it works and what it does. Alex sent me code for DeepSHAP.
 * Clarified what controls are in ChIP-seq experiments. Alex said that we don't really _need_ controls, and especially for CUT&RUN we don't use them.
+
+**July 7 Zoom meeting**:
+* Met with Alex and Georgi to talk about ChIP-seq and CUT&RUN data
+* Georgi explained all the data he has
+* Thought about what data to use, probably will do CTCF and FOSL2
+
+**July 12 Zoom meeting**:
+* Met with Alex to go over data preparation
+  * Alex explained how to get data from ENCODE, what FRiP score is, and how I'll do liftover from hg19 to hg38
+  * I will get ChIP-seq data from ENCODE and CUT&RUN data from Georgi
+* Decided what data to use: A549 CTCF and FOSL2 and maybe K562 GATA1
