@@ -27,5 +27,6 @@ General discussion topics from meetings w/ Alex before June 17:
 * Finally, we got the data from Georgi!
 * Met with Alex to discuss how to convert BAMs to BigWigs and what types of models I will train
   * I will train two single-task models on CTCF and FOSL2 ChIP-seq data
+  * I will train two single-task models on CTCF and FOSL2 CUT&RUN data (without splitting by fragment length)
   * I will train two multi-task models on CTCF and FOSL2 CUT&RUN data (with two tasks being short and long fragments)
   * Potentially, I may train other multit-task models based on various combinations of length of CUT&RUN fragment or multi-tasking between ChIP-seq and CUT&RUN
