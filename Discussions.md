@@ -22,3 +22,10 @@ General discussion topics from meetings w/ Alex before June 17:
   * Alex explained how to get data from ENCODE, what FRiP score is, and how I'll do liftover from hg19 to hg38
   * I will get ChIP-seq data from ENCODE and CUT&RUN data from Georgi
 * Decided what data to use: A549 CTCF and FOSL2 and maybe K562 GATA1
+
+**July 26 Zoom meeting**:
+* Finally, we got the data from Georgi!
+* Met with Alex to discuss how to convert BAMs to BigWigs and what types of models I will train
+  * I will train two single-task models on CTCF and FOSL2 ChIP-seq data
+  * I will train two multi-task models on CTCF and FOSL2 CUT&RUN data (with two tasks being short and long fragments)
+  * Potentially, I may train other multit-task models based on various combinations of length of CUT&RUN fragment or multi-tasking between ChIP-seq and CUT&RUN
