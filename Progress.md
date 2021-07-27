@@ -5,4 +5,6 @@
   1. Calculated various [metrics](https://docs.google.com/spreadsheets/d/1BXC8yY809Zoo6NIPjypzYnx0Rv2m0Gq8Ni-azA7H0M4/edit?usp=sharing) and confirmed similarity between single- and multi-task code
   2. Plotted true vs predicted [profiles](https://docs.google.com/document/d/19mcSTNfLnifzSDvpdVqZNuh4C46ma9FdeRdtKBrhXV4/edit)
   3. Computed and [visualized](https://docs.google.com/document/d/1D4rh1AwU0LDUqoQqoCiZKGF6g_NckDsJRid0UL3caaU/edit?usp=sharing) importance scores with DeepSHAP and verified that I see expected motifs for GATA2 and SPI1 (roughly GATAA and GGAAGTG, respectively)
+* Processed CTCF and FOSL2 ChIP-seq and CUT&RUN BAM files to BigWigs and plotted fragment length for CUT&RUN data
+* Trained single-task models on CTCF and FOSL2 ChIP-seq data with good [metrics](INSERT LINK), nice true vs pred [profile examples](INSERT LINK), and great TF-MoDISco [motif results](INSERT LINK)
   
