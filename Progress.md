@@ -8,4 +8,4 @@
 * Trained single-task models on CTCF and FOSL2 ChIP-seq data with good [metrics](https://github.com/katie-sp/bpnet-internship/blob/a034ad1f6ba8f278c42fa4ac8afd478740c2c57e/wiki-images/metrics_CTCF_FOSL2.png), nice true vs pred [profile examples](https://github.com/katie-sp/bpnet-internship/blob/a034ad1f6ba8f278c42fa4ac8afd478740c2c57e/wiki-images/profiles_CTCF_FOSL2.pdf), and great TF-MoDISco [motif results](https://github.com/katie-sp/bpnet-internship/blob/f01d0f80a3bbde25f2346a6693d279d197e97679/wiki-images/viz_motifs_all_peaks.pdf)
 * Created [pipeline script](https://github.com/katie-sp/bpnet-internship/blob/8997669583022aa99525d2ca551319b50185c8d6/pipeline.py) for training single- or multi-task models, saving predictions, then running DeepSHAP and TF-MoDISco
 * Ran pipeline on CTCF and FOSL2 chip-seq and cutnrun (single-task and multi-task with fragment length cutoffs of <120 and >150) and ran report notebooks
-  
+* Analyzed differences in motif hits by task and compared to DNase-seq; compiled results in [this slide deck](https://docs.google.com/presentation/d/1Enr_0tmKNyRt3uH7rVP2gpEo-2K8V5owPY_MUtuCofI/edit?usp=sharing)
